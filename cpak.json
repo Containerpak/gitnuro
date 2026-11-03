@@ -4,7 +4,7 @@
   "name": "Gitnuro",
   "description": "A multiplatform Git client focused on speed and a clear interface.",
   "version": "1.5.0",
-  "image": "ghcr.io/containerpak/gitnuro@sha256:b990689eab34577fc48965ec49d9eca7bae3e86f18bcfdad7e749171c93c4aba",
+  "image": "ghcr.io/containerpak/gitnuro@sha256:00ed48d4024ad8916338546a4bf9f96a8fa45abeb0ab463084ff7bfffbfbbf4c",
   "binaries": [
     "/usr/bin/gitnuro"
   ],
